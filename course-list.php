@@ -65,7 +65,11 @@
                         <a href="course-delete.php?row_id=<?= $row['id'] ?>">
                             <button>Delete</button>
                         </a>
+                         <a href="course-edit.php?row_id=<?= $row['id'] ?>">
+                            <button>Edit</button>
+                        </a>
                     </td>
+                    
                 </tr>
 
 
